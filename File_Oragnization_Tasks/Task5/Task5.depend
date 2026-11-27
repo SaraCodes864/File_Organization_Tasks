@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1793375828 source:e:\computer science journey\c++\file_organization\taskes\task5\main.cpp
+	<iostream>
+	<fstream>
+
